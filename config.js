@@ -17,5 +17,6 @@
 window.RENTIFY_CONFIG = {
   MODE: 'production',
   SUPABASE_URL: 'https://yaataxqiuexcemvbbznk.supabase.co',   // Project URL (base URL, no trailing slash, no /rest/v1)
-  SUPABASE_ANON_KEY: 'sb_publishable_4jgTTRHTXD7FPwaFzSkxYw_Riu58QWa'   // publishable (public) key - safe in the browser
+  SUPABASE_ANON_KEY: 'sb_publishable_4jgTTRHTXD7FPwaFzSkxYw_Riu58QWa',   // publishable (public) key - safe in the browser
+  OAUTH_REDIRECT_TO: 'https://raktataimur05-hash.github.io'   // where Google sign-in returns to (must be in Supabase Redirect URLs)
 };
